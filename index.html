@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="light dark" />
+<title>Download Life OS Dashboard</title>
+<meta name="description" content="Download the Life OS Dashboard for Mac, Windows, iPad and Android. GitHub only, no app stores. Connect your own Notion and sync." />
+<link rel="icon" href="./icon.svg" type="image/svg+xml" />
+<style>
+  :root{
+    --bg:#f7f5f2; --surface:#fff; --surface-2:#f0ece6; --text:#1c1b1a;
+    --dim:#7d766a; --border:#e6e0d8; --accent:#e4572e; --accent-soft:#fbe9e2;
+    --charcoal:#1c1b1a; --charcoal-text:#f5f1ec; --green:#3f8560; --radius:18px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --bg:#141312; --surface:#1f1d1b; --surface-2:#2a2724; --text:#f2ede7;
+      --dim:#a79d90; --border:#37322d; --accent:#f0703f; --accent-soft:#3a241b;
+      --charcoal:#0e0d0c; --green:#6cb98c; }
+  }
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);
+    font-family:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.55}
+  main{max-width:1020px;margin:0 auto;padding:28px 20px 64px}
+  .hero{background:var(--charcoal);color:var(--charcoal-text);border-radius:24px;
+    padding:34px 28px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+  .hero img{width:92px;height:92px;border-radius:22px}
+  .hero h1{margin:0;font-size:clamp(28px,5vw,42px);letter-spacing:-.02em;line-height:1.1}
+  .hero p{margin:10px 0 0;opacity:.78;max-width:560px}
+  .meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+  .pill{border:1px solid rgba(245,241,236,.28);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
+  h2{font-size:22px;letter-spacing:-.01em;margin:38px 0 6px}
+  .sub{color:var(--dim);margin:0 0 18px;max-width:680px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px}
+  .card h3{margin:0 0 4px;font-size:18px}
+  .kind{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+  .card p{color:var(--dim);font-size:14px;margin:8px 0 14px}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;
+    font-weight:800;border-radius:999px;padding:11px 18px;font-size:15px}
+  .btn.secondary{background:transparent;color:var(--text);border:1px solid var(--border)}
+  .req{font-size:13px;color:var(--dim);margin-top:12px}
+  ol.steps{padding-left:20px} ol.steps li{margin:8px 0}
+  .panel{background:var(--surface-2);border-radius:var(--radius);padding:20px 22px}
+  .panel p{margin:6px 0;color:var(--dim)}
+  a{color:var(--accent);font-weight:700}
+  footer{margin-top:44px;color:var(--dim);font-size:14px;border-top:1px solid var(--border);padding-top:18px}
+  .check{color:var(--green);font-weight:800}
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <img src="./icon.svg" alt="Life OS Dashboard app icon, a muted orange rising sun with a check over a charcoal horizon" />
+    <div>
+      <h1>Life OS Dashboard</h1>
+      <p>Your Ultimate Life OS from Notion, as a fast daily app. Tasks, calendar,
+      projects, goals, habits, focus timer, finance, knowledge and content,
+      in Light and Dark.</p>
+      <div class="meta">
+        <span class="pill">Version 1.0.0</span>
+        <span class="pill">GitHub only, no app stores</span>
+        <span class="pill">Connect your own Notion</span>
+      </div>
+    </div>
+  </section>
+
+  <h2>Download for your device</h2>
+  <p class="sub">Pick one. Desktop installers and the Android package live in
+  GitHub Releases. The iPad and Android web app installs straight from this page.</p>
+
+  <div class="grid">
+    <article class="card">
+      <span class="kind">Desktop app</span>
+      <h3>Mac</h3>
+      <p>Real desktop app built with Electron. Download the .dmg, drag the app
+      into Applications, open it.</p>
+      <a class="btn" href="https://github.com/SamiGFX/life-os-downloads/releases/latest">Download for Mac</a>
+      <p class="req">macOS 11 or newer, Apple silicon and Intel. Unsigned, so
+      macOS asks once to confirm opening it: right click, Open.</p>
+    </article>
+
+    <article class="card">
+      <span class="kind">Desktop app</span>
+      <h3>Windows</h3>
+      <p>Real desktop app built with Electron. Download the installer, run it,
+      open Life OS Dashboard from the Start menu.</p>
+      <a class="btn" href="https://github.com/SamiGFX/life-os-downloads/releases/latest">Download for Windows</a>
+      <p class="req">Windows 10 or 11, 64-bit. Unsigned, so SmartScreen asks
+      once: More info, Run anyway.</p>
+    </article>
+
+    <article class="card">
+      <span class="kind">Installable web app</span>
+      <h3>iPad</h3>
+      <p>Open the web app in Safari, tap Share, then Add to Home Screen.
+      It runs full screen like an app. This is a PWA, not an App Store app.</p>
+      <a class="btn" href="./app/index.html">Open the iPad web app</a>
+      <p class="req">iPadOS 16 or newer. Notion blocks direct browser sync,
+      so sync from the Mac, Windows or Android app. Local items save on the iPad.</p>
+    </article>
+
+    <article class="card">
+      <span class="kind">Web app and APK</span>
+      <h3>Android</h3>
+      <p>Install the web app from Chrome, Add to Home Screen, or download the
+      Android package (.apk) from GitHub Releases and sideload it.
+      Not a Google Play app.</p>
+      <a class="btn" href="./app/index.html">Open the Android web app</a>
+      <p class="req">Android 10 or newer. The APK is a Capacitor build of the
+      same app, debug signed for sideloading.</p>
+    </article>
+  </div>
+
+  <h2>Set up in four steps</h2>
+  <ol class="steps">
+    <li><strong>Duplicate the Notion template</strong> into your own workspace.
+      Keep the database names as they are.</li>
+    <li><strong>Download and install</strong> the app for your device above.</li>
+    <li><strong>Connect your own Notion</strong> in Settings. Sign in with your
+      own account and choose your Life OS workspace. No shared token, and the
+      app finds your databases by name, so no database ids to paste.</li>
+    <li><strong>Start syncing.</strong> The first sync runs straight after
+      connecting. After that, Sync now any time, plus a daily sync.
+      Anything you add in the app is never overwritten by a sync.</li>
+  </ol>
+  <p>Full walkthrough, with checklists and troubleshooting:
+  <a href="https://app.notion.com/p/440148fea6a58155bd82f64803abe8b3">Setup Guide in Notion</a>.</p>
+
+  <h2>How the GitHub setup works</h2>
+  <div class="panel">
+    <p><span class="check">Source code: private.</span> The dashboard source
+    lives in a private GitHub repo. You never need access to it to use the app.</p>
+    <p><span class="check">Downloads: public.</span> This page and the release
+    files live in this separate public repo, so anyone with the Notion link
+    can download. That split is deliberate.</p>
+    <p><span class="check">No stores.</span> Nothing here is published to the
+    App Store, Google Play, the Mac App Store or the Microsoft Store.
+    No store signing, no store fees. Installers are unsigned, which is why
+    your system asks once before opening them.</p>
+  </div>
+
+  <footer>
+    Life OS Dashboard 1.0.0 by Sami Khan, Samiuix.
+    <a href="https://www.samiuix.com">samiuix.com</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Life OS Dashboard app icon</title>
+  <desc>Muted-orange rising sun with a charcoal check mark, over a charcoal horizon line, on a warm off-white rounded square. Life OS look: charcoal #2B2F33, warm gray #F3EEE6, muted orange #E4572E.</desc>
+  <rect x="0" y="0" width="1024" height="1024" rx="220" fill="#F3EEE6"/>
+  <path d="M 222 640 A 290 290 0 0 1 802 640 Z" fill="#E4572E"/>
+  <polyline points="438,606 492,656 584,566" fill="none" stroke="#2B2F33" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="92" y1="640" x2="932" y2="640" stroke="#2B2F33" stroke-width="30" stroke-linecap="round"/>
+</svg>
