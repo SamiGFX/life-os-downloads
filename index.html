@@ -44,6 +44,13 @@
   .panel{background:var(--surface-2);border-radius:var(--radius);padding:20px 22px}
   .panel p{margin:6px 0;color:var(--dim)}
   a{color:var(--accent);font-weight:700}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+  th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--surface-2)}
+  .shot{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;margin:12px 0}
+  .shot b{display:block;margin-bottom:4px}
+  .shot p{margin:4px 0;color:var(--dim);font-size:14px}
+  code{background:var(--surface-2);padding:2px 6px;border-radius:6px;font-size:13px}
   footer{margin-top:44px;color:var(--dim);font-size:14px;border-top:1px solid var(--border);padding-top:18px}
   .check{color:var(--green);font-weight:800}
 </style>
@@ -117,15 +124,60 @@
     <li><strong>Duplicate the Notion template</strong> into your own workspace.
       Keep the database names as they are.</li>
     <li><strong>Download and install</strong> the app for your device above.</li>
-    <li><strong>Connect your own Notion</strong> in Settings. Sign in with your
-      own account and choose your Life OS workspace. No shared token, and the
-      app finds your databases by name, so no database ids to paste.</li>
+    <li><strong>Connect your own Notion</strong> in Settings. In the web dashboard there is no token field, sign in with your own account and choose your Life OS workspace. In the downloaded desktop app only, use your own Notion integration, see Getting Started, Flow 2, below. The app finds your databases by name, so no database ids to paste.</li>
     <li><strong>Start syncing.</strong> The first sync runs straight after
       connecting. After that, Sync now any time, plus a daily sync.
       Anything you add in the app is never overwritten by a sync.</li>
   </ol>
   <p>Full walkthrough, with checklists and troubleshooting:
   <a href="https://app.notion.com/p/440148fea6a58155bd82f64803abe8b3">Setup Guide in Notion</a>.</p>
+
+
+  <h2>Getting Started, with screenshots</h2>
+  <p class="sub">The same illustrated guide that is at the top of Guide in the Life OS Dashboard, sections A to F. The four screenshots live in the dashboard Guide, open Guide and Templates, Getting Started is at the top.</p>
+
+  <h3>A. What you get</h3>
+  <p>Notion is the source of truth. It holds your real data in 15 databases. The dashboard app is a fast daily view of the same data: Command Center, Tasks and Kanban, Calendar, Projects, Goals and Habits, Focus Timer, Finance, Knowledge, Creative Studio, Life and Career, Weekly Review, Guide, and Settings. Nothing you add in the dashboard is overwritten by a sync.</p>
+  <div class="shot"><b>Screenshot 1, Command Center</b><p>Command Center with "Good evening, Sami.", Due today, habits, Quick notes, and Reminders. See it in the dashboard Guide.</p></div>
+
+  <h3>B. Duplicate the Notion template</h3>
+  <ol class="steps"><li>Open the Life OS link you were sent.</li><li>At the top right, click <strong>Duplicate</strong>.</li><li>Choose your own Notion workspace.</li><li>Wait for the copy to finish. Do not edit the original shared copy.</li><li>Keep the database names as they are, the dashboard sync expects them.</li></ol>
+
+  <h3>C. Download the app, v1.0.1</h3>
+  <p>Current version v1.0.1, released Dec 25, 2026, built by CI run #5, all jobs successful. Do not download the v1.0.0 desktop builds, they open to a black screen.</p>
+  <ul><li>Mac: Life.OS.Dashboard-1.0.1-arm64.dmg, 110 MB, or the Mac zip, 107 MB</li><li>Windows: Life.OS.Dashboard.Setup.1.0.1.exe, 99.3 MB, the installer. Do not download Life.OS.Dashboard.exe, 200 MB, that is the unpacked app, not the installer. Windows zip, 130 MB.</li><li>Linux: Life.OS.Dashboard-1.0.1.AppImage, 116 MB</li><li>Android: app-debug.apk, 4 MB</li><li>iPad: use the web app from this page, Add to Home Screen in Safari</li></ul>
+  <div class="shot"><b>Screenshot 2, Guide section</b><p>The Guide section in the dashboard, with Getting Started at the top, then the Setup Guide banner and Get the apps card. See it in the dashboard Guide.</p></div>
+
+  <h3>D. Install on your device</h3>
+  <p><strong>Mac:</strong> open the .dmg, drag the app into Applications. If macOS says the app is damaged, click Cancel, do not click Move to Trash, then right-click the app, Open, Open again. If that still fails, run in Terminal: <code>xattr -cr "/Applications/Life OS Dashboard.app"</code>. Coming in v1.0.2: double-click Install-Life-OS-Mac.command in the .dmg, it runs the quarantine fix automatically. The app is unsigned, no Apple Developer ID yet, $99 a year, so Gatekeeper warns. Do not run <code>spctl --master-disable</code>.</p>
+  <p><strong>Windows:</strong> run Life.OS.Dashboard.Setup.1.0.1.exe, 99.3 MB. SmartScreen asks once: More info, Run anyway.</p>
+  <p><strong>iPad / Android:</strong> installable web app, Add to Home Screen. Notion blocks direct browser sync on iPad, so sync from Mac, Windows, or Android. Android APK, 4 MB, sideload from Releases. Neither is a store app.</p>
+
+  <h3>E. Connect your Notion</h3>
+  <p><strong>Flow 1, web dashboard:</strong> Settings has a Notion connection card with a single toggle. When disconnected, a Connect Notion and sync button. When connected, Disconnect Notion with a confirm. There is no Client ID, no secret, and no token field here. Sign in with your own Notion account, choose the workspace that holds your copy of the Life OS, allow the app to read the databases.</p>
+  <div class="shot"><b>Screenshot 3, Settings, Notion connection</b><p>Settings, Notion connection card, Flow 1 web, no Client ID, no secret, no token field here, versus Flow 2 downloaded desktop app only. See it in the dashboard Guide.</p></div>
+  <p><strong>Flow 2, downloaded desktop app only:</strong> the Connect your Notion dialog belongs to the desktop app only. Create a free integration at notion.so/my-integrations, public integration, redirect URI <code>http://127.0.0.1:8765/callback</code>, then paste its client id and secret. Or paste your own internal integration token, starting <code>secret_</code>. They stay on this device. Nothing is shared. Buttons: Connect and sync / Cancel.</p>
+  <div class="shot"><b>Screenshot 4, Connect your Notion dialog, desktop app only</b><p>Connect your Notion dialog with Client ID, Client secret, Or paste your own internal integration token secret_..., Connect and sync / Cancel. The original screenshot is in the dashboard Guide.</p></div>
+  <p>To disconnect, open Settings, click Disconnect Notion, and confirm. Sync stops. Your Notion data stays in Notion.</p>
+
+  <h3>F. Start syncing and a first day</h3>
+  <p>After you connect, click Sync Now in Settings. The first sync reads all 15 databases and takes longer. After that, the app syncs every morning at 07:42 PKT, and you can press Sync Now at any time. Open My Day, pick your top 3 tasks, use the Focus Timer, check in your habits, add one note in Quick Notes, and at the end of the day open Weekly Review.</p>
+
+  <h3>Expected errors and solutions</h3>
+  <table>
+  <tr><th>Error</th><th>Cause</th><th>Fix</th></tr>
+  <tr><td>Integration not found</td><td>Integration not created, or in a different workspace</td><td>Create it at notion.so/my-integrations in the workspace that holds your Life OS</td></tr>
+  <tr><td>Invalid token</td><td>Token copied wrong, or from a different integration</td><td>Copy it again, it starts secret_, paste it whole, no spaces</td></tr>
+  <tr><td>Redirect URI mismatch</td><td>Redirect URI in Notion does not match exactly</td><td>Set it to exactly http://127.0.0.1:8765/callback, no trailing slash, no https</td></tr>
+  <tr><td>Sync found 0 databases</td><td>Integration not shared with the databases, or wrong workspace</td><td>Share each Life OS database with the integration, or connect the workspace with your copy, then Sync Now</td></tr>
+  <tr><td>Sync fails, network error</td><td>No internet, or Notion unreachable</td><td>Check internet, press Sync Now again, then disconnect and connect again</td></tr>
+  <tr><td>Mac damaged, Gatekeeper</td><td>App is unsigned, macOS quarantines it</td><td>Cancel, right-click the app, Open, Open again, or run xattr -cr "/Applications/Life OS Dashboard.app"</td></tr>
+  <tr><td>Windows SmartScreen</td><td>App is unsigned, Windows warns once</td><td>More info, Run anyway, and use the Setup.1.0.1.exe installer, not the 200 MB unpacked exe</td></tr>
+  <tr><td>Empty dashboard after sync</td><td>First sync did not finish, or wrong workspace</td><td>Check last synced time in Settings, press Sync Now again</td></tr>
+  <tr><td>Wrong workspace</td><td>A different workspace was chosen</td><td>Settings, Disconnect Notion, connect again with the correct workspace, Sync Now</td></tr>
+  <tr><td>Notion blocks direct browser calls, iPad web app</td><td>Notion does not allow direct browser API calls</td><td>Sync from Mac, Windows, or Android instead. Local items still save on the iPad.</td></tr>
+  </table>
+  <p>Full walkthrough with checklists: <a href="https://app.notion.com/p/440148fea6a58155bd82f64803abe8b3">Setup Guide in Notion</a>.</p>
 
   <h2>How the GitHub setup works</h2>
   <div class="panel">
